@@ -1,5 +1,4 @@
-# PHP Web/API framework "Phate"
-〜C-Extention版〜
+# "Phate" (PHP Web/API framework C-extension)
 
 ## "Phate" as "PHP http application thin engine"
 
